@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio05IC_20253446.NewPage1"
+             Title="Rectángulo">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Label Text="Perímetro y Superficie de un Rectángulo"
+               FontSize="22"
+               HorizontalOptions="Center"/>
+
+        <Entry x:Name="entryBase"
+               Placeholder="Ingrese la base"
+               Keyboard="Numeric"/>
+
+        <Entry x:Name="entryAltura"
+               Placeholder="Ingrese la altura"
+               Keyboard="Numeric"/>
+
+        <Button Text="Calcular"
+                Clicked="Button_Clicked"/>
+
+        <Entry x:Name="entryPerimetro"
+               Placeholder="Perímetro"
+               IsReadOnly="True"/>
+
+        <Entry x:Name="entrySuperficie"
+               Placeholder="Superficie"
+               IsReadOnly="True"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
